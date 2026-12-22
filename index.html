@@ -16,6 +16,10 @@
     <script defer src="https://use.fontawesome.com/releases/v5.1.1/js/all.js" integrity="sha384-BtvRZcyfv4r0x/phJt9Y9HhnN5ur1Z+kZbKVgzVBAlQZX4jvAuImlIz+bG7TS00a" crossorigin="anonymous"></script>
     <!-- Theme CSS -->  
     <link id="theme-style" rel="stylesheet" href="assets/css/pillar-1.css">
+    <style>
+        .resume-company-name { white-space: nowrap; margin-left: 1rem; }
+        .resume-position-title sup { font-size: 0.7em; }
+    </style>
 </head> 
 
 <body>	
@@ -30,16 +34,14 @@
 						    <h1 class="name mt-0 mb-1 text-white text-uppercase text-uppercase">Guodong Mu</h1>
 						    <div class="title mb-3">CV Researcher</div>
 						    <ul class="list-unstyled">
-							    <li class="mb-2"><a href="#"><i class="far fa-envelope fa-fw mr-2" data-fa-transform="grow-3"></i>muyouhang@163.com</a></li>
+							    <li class="mb-2"><a href="mailto:muyouhang@163.com"><i class="far fa-envelope fa-fw mr-2" data-fa-transform="grow-3"></i>muyouhang@163.com</a></li>
 							    <!-- <li><a href="#"><i class="fas fa-mobile-alt fa-fw mr-2" data-fa-transform="grow-6"></i>+86-13141040066</a></li> -->
 						    </ul>
 					    </div><!--//primary-info-->
 					    <div class="secondary-info ml-md-auto mt-2">
 						    <ul class="resume-social list-unstyled">
-				                <!--<li class="mb-3"><a href="#"><span class="fa-container text-center mr-2"><i class="fab fa-linkedin-in fa-fw"></i></span>linkedin.com/in/stevedoe</a></li>-->
-				                <!--<li class="mb-3"><a href="#"><span class="fa-container text-center mr-2"><i class="fab fa-github-alt fa-fw"></i></span>github.com/muyouhang</a></li>-->
-				                <!--<li class="mb-3"><a href="#"><span class="fa-container text-center mr-2"><i class="fab fa-codepen fa-fw"></i></span>codepen.io/username/</a></li>-->
-				                <!--<li><a href="#"><span class="fa-container text-center mr-2"><i class="fas fa-globe"></i></span>yourwebsite.com</a></li>-->
+						        <li class="mb-2"><a href="https://scholar.google.com/citations?user=ksJ15z4AAAAJ" target="_blank" rel="noopener"><span class="fa-container text-center mr-2"><i class="fas fa-graduation-cap fa-fw"></i></span>Google Scholar</a></li>
+						        <li class="mb-2"><a href="https://github.com/muyouhang" target="_blank" rel="noopener"><span class="fa-container text-center mr-2"><i class="fab fa-github-alt fa-fw"></i></span>github.com/muyouhang</a></li>
 						    </ul>
 					    </div><!--//secondary-info-->
 					    
@@ -48,12 +50,14 @@
 		    </header>
 		    <div class="resume-body p-5">
 			    <section class="resume-section summary-section mb-5">
-				    <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">Reseacher Interests</h2>
+				    <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">Research Interests</h2>
 				    <div class="resume-section-content">
 						<ul>
 							<li>2D/3D Face Recognition</li>
-							<li>2D/3D Face Anti-Spoofing </li>
+							<li>2D/3D Face Anti-Spoofing</li>
 							<li>3D Face Reconstruction</li>
+							<li>Face Template Protection &amp; Synthetic Face Recognition</li>
+							<li>Image Tokenization &amp; Compression</li>
 						</ul>
 					</div>
 			    </section><!--//summary-section-->
@@ -72,12 +76,174 @@
 						    <h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">Publications</h2>
 						    <div class="resume-section-content">
 							    <div class="resume-timeline position-relative">
+
+									<!-- 2026 -->
+								    <article class="resume-timeline-item position-relative pb-5">
+									    <div class="resume-timeline-item-header mb-2">
+										    <div class="d-flex flex-column flex-md-row">
+										        <h3 class="resume-position-title font-weight-bold mb-1">GloTok: Global Perspective Tokenizer for Image Reconstruction and Generation</h3>
+												<div class="resume-company-name ml-auto">AAAI 2026</div>
+											</div><!--//row-->
+											<div class="resume-position-time">X. Zhao, Z. Zhang, Y. Huang, Y. Mi, G. Mu, S. Ding, J. Wang, R. Guo, and S. Zhou</div>
+										    <div class="resume-position-time">AAAI Conference on Artificial Intelligence (AAAI), 2026.</div>
+											<a href="https://arxiv.org/abs/2511.14184">[ Paper ]</a>
+										</div><!--//resume-timeline-item-header-->
+									    <div class="resume-timeline-item-desc">
+										    <p> 
+												Existing state-of-the-art image tokenization methods leverage diverse semantic features from pre-trained vision models for additional supervision, to expand the distribution of latent representations and thereby improve the quality of image reconstruction and generation. These methods employ a locally supervised approach for semantic supervision, which limits the uniformity of semantic distribution. However, VA-VAE proves that a more uniform feature distribution yields better generation performance. In this work, we introduce a Global Perspective Tokenizer (GloTok), which utilizes global relational information to model a more uniform semantic distribution of tokenized features. Specifically, a codebook-wise histogram relation learning method is proposed to transfer the semantics, which are modeled by pre-trained models on the entire dataset, to the semantic codebook. Then, we design a residual learning module that recovers the fine-grained details to minimize the reconstruction error caused by quantization. Through the above design, GloTok delivers more uniformly distributed semantic latent representations, which facilitates the training of autoregressive (AR) models for generating high-quality images without requiring direct access to pre-trained models during the training process. Experiments on the standard ImageNet-1k benchmark clearly show that our proposed method achieves state-of-the-art reconstruction performance and generation quality.
+											</p>
+										    <h4 class="resume-timeline-item-desc-heading font-weight-bold">Keywords:</h4>
+										    <ul class="list-inline">
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Image Tokenization</span></li>
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Image Generation</span></li>
+											</ul>
+									    </div><!--//resume-timeline-item-desc-->
+								    </article><!--//resume-timeline-item-->
+
+									<!-- 2025 -->
+								    <article class="resume-timeline-item position-relative pb-5">
+									    <div class="resume-timeline-item-header mb-2">
+										    <div class="d-flex flex-column flex-md-row">
+										        <h3 class="resume-position-title font-weight-bold mb-1">Switchable Token-Specific Codebook Quantization for Face Image Compression</h3>
+												<div class="resume-company-name ml-auto">NeurIPS 2025</div>
+											</div><!--//row-->
+											<div class="resume-position-time">Y. Wang, H. Wang, G. Mu, R. Zhang, J. Chen, J. Zhang, J. Wang, Y. Xie, Z. Zhang, and S. Ding</div>
+										    <div class="resume-position-time">Advances in Neural Information Processing Systems (NeurIPS), 2025.</div>
+											<a href="https://arxiv.org/abs/2510.22943">[ Paper ]</a>
+										</div><!--//resume-timeline-item-header-->
+									    <div class="resume-timeline-item-desc">
+										    <p> 
+												With the ever-increasing volume of visual data, the efficient and lossless transmission, along with its subsequent interpretation and understanding, has become a critical bottleneck in modern information systems. The emerged codebook-based solution utilize a globally shared codebook to quantize and dequantize each token, controlling the bpp by adjusting the number of tokens or the codebook size. However, for facial images, which are rich in attributes, such global codebook strategies overlook both the category-specific correlations within images and the semantic differences among tokens, resulting in suboptimal performance, especially at low bpp. Motivated by these observations, we propose a Switchable Token-Specific Codebook Quantization for face image compression, which learns distinct codebook groups for different image categories and assigns an independent codebook to each token. By recording the codebook group to which each token belongs with a small number of bits, our method can reduce the loss incurred when decreasing the size of each codebook group. This enables a larger total number of codebooks under a lower overall bpp, thereby enhancing the expressive capability and improving reconstruction performance. Owing to its generalizable design, our method can be integrated into any existing codebook-based representation learning approach and has demonstrated its effectiveness on face recognition datasets, achieving an average accuracy of 93.51% for reconstructed images at 0.05 bpp.
+											</p>
+										    <h4 class="resume-timeline-item-desc-heading font-weight-bold">Keywords:</h4>
+										    <ul class="list-inline">
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Face Image Compression</span></li>
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Codebook Quantization</span></li>
+											</ul>
+									    </div><!--//resume-timeline-item-desc-->
+								    </article><!--//resume-timeline-item-->
+
+								    <article class="resume-timeline-item position-relative pb-5">
+									    <div class="resume-timeline-item-header mb-2">
+										    <div class="d-flex flex-column flex-md-row">
+										        <h3 class="resume-position-title font-weight-bold mb-1">EnfoMax: Domain Entropy and Mutual Information Maximization for Domain Generalized Face Anti-Spoofing</h3>
+												<div class="resume-company-name ml-auto">Neurocomputing 2025</div>
+											</div><!--//row-->
+											<div class="resume-position-time">T. Zheng, B. Li, S. Wu, B. Wan, G. Mu, S. Liu, S. Ding, and J. Wang</div>
+										    <div class="resume-position-time">Neurocomputing, vol. 655, 131388, 2025.</div>
+											<a href="https://doi.org/10.1016/j.neucom.2025.131388">[ Paper ]</a>
+											<a href="https://arxiv.org/abs/2302.08674">[ arXiv ]</a>
+										</div><!--//resume-timeline-item-header-->
+									    <div class="resume-timeline-item-desc">
+										    <p> 
+												The face anti-spoofing (FAS) method performs well under intra-domain setups. However, its cross-domain performance is unsatisfactory. As a result, the domain generalization (DG) method has gained more attention in FAS. Existing methods treat FAS as a simple binary classification task and propose a heuristic training objective to learn domain-invariant features. However, there is no theoretical explanation of what a domain-invariant feature is. Additionally, the lack of theoretical support makes domain generalization techniques such as adversarial training lack training stability. To address these issues, this paper proposes the EnfoMax framework, which uses information theory to analyze cross-domain FAS tasks. This framework provides theoretical guarantees and optimization objectives for domain-generalized FAS tasks. EnfoMax maximizes the domain entropy and mutual information of live samples in source domains without using adversarial learning. Experimental results demonstrate that our approach performs well on extensive public datasets and outperforms state-of-the-art methods.
+											</p>
+										    <h4 class="resume-timeline-item-desc-heading font-weight-bold">Keywords:</h4>
+										    <ul class="list-inline">
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Face Anti-Spoofing</span></li>
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Domain Generalization</span></li>
+											</ul>
+									    </div><!--//resume-timeline-item-desc-->
+								    </article><!--//resume-timeline-item-->
+
+								    <article class="resume-timeline-item position-relative pb-5">
+									    <div class="resume-timeline-item-header mb-2">
+										    <div class="d-flex flex-column flex-md-row">
+										        <h3 class="resume-position-title font-weight-bold mb-1">SlerpFace: Face Template Protection via Spherical Linear Interpolation</h3>
+												<div class="resume-company-name ml-auto">AAAI 2025</div>
+											</div><!--//row-->
+											<div class="resume-position-time">Z. Zhong, Y. Mi, Y. Huang, J. Xu, G. Mu, S. Ding, J. Zhang, R. Guo, Y. Wu, and S. Zhou</div>
+										    <div class="resume-position-time">AAAI Conference on Artificial Intelligence (AAAI), 2025.</div>
+											<a href="https://arxiv.org/abs/2407.03043">[ Paper ]</a>
+										</div><!--//resume-timeline-item-header-->
+									    <div class="resume-timeline-item-desc">
+										    <p> 
+												Contemporary face recognition systems use feature templates extracted from face images to identify persons. To enhance privacy, face template protection techniques are widely employed to conceal sensitive identity and appearance information stored in the template. This paper identifies an emerging privacy attack form utilizing diffusion models that could nullify prior protection. The attack can synthesize high-quality, identity-preserving face images from templates, revealing persons' appearance. Based on studies of the diffusion model's generative capability, this paper proposes a defense by rotating templates to a noise-like distribution. This is achieved efficiently by spherically and linearly interpolating templates on their located hypersphere. This paper further proposes to group-wisely divide and drop out templates' feature dimensions, to enhance the irreversibility of rotated templates. The proposed techniques are concretized as a novel face template protection technique, SlerpFace. Extensive experiments show that SlerpFace provides satisfactory recognition accuracy and comprehensive protection against inversion and other attack forms, superior to prior arts.
+											</p>
+										    <h4 class="resume-timeline-item-desc-heading font-weight-bold">Keywords:</h4>
+										    <ul class="list-inline">
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Face Template Protection</span></li>
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Privacy Security</span></li>
+											</ul>
+									    </div><!--//resume-timeline-item-desc-->
+								    </article><!--//resume-timeline-item-->
+
+									<!-- 2024 -->
+								    <article class="resume-timeline-item position-relative pb-5">
+									    <div class="resume-timeline-item-header mb-2">
+										    <div class="d-flex flex-column flex-md-row">
+										        <h3 class="resume-position-title font-weight-bold mb-1">ID<sup>3</sup>: Identity-Preserving-yet-Diversified Diffusion Models for Synthetic Face Recognition</h3>
+												<div class="resume-company-name ml-auto">NeurIPS 2024</div>
+											</div><!--//row-->
+											<div class="resume-position-time">J. Xu, S. Li, J. Wu, M. Xiong, A. Deng, J. Ji, Y. Huang, G. Mu, W. Feng, S. Ding, and B. Hooi</div>
+										    <div class="resume-position-time">Advances in Neural Information Processing Systems (NeurIPS), 2024.</div>
+											<a href="https://arxiv.org/abs/2409.17576">[ Paper ]</a>
+										</div><!--//resume-timeline-item-header-->
+									    <div class="resume-timeline-item-desc">
+										    <p> 
+												Synthetic face recognition (SFR) aims to generate synthetic face datasets that mimic the distribution of real face data, which allows for training face recognition models in a privacy-preserving manner. Despite the remarkable potential of diffusion models in image generation, current diffusion-based SFR models struggle with generalization to real-world faces. To address this limitation, we outline three key objectives for SFR: (1) promoting diversity across identities (inter-class diversity), (2) ensuring diversity within each identity by injecting various facial attributes (intra-class diversity), and (3) maintaining identity consistency within each identity group (intra-class identity preservation). Inspired by these goals, we introduce a diffusion-fueled SFR model termed ID<sup>3</sup>. ID<sup>3</sup> employs an ID-preserving loss to generate diverse yet identity-consistent facial appearances. Theoretically, we show that minimizing this loss is equivalent to maximizing the lower bound of an adjusted conditional log-likelihood over ID-preserving data. This equivalence motivates an ID-preserving sampling algorithm, which operates over an adjusted gradient vector field, enabling the generation of fake face recognition datasets that approximate the distribution of real-world faces. Extensive experiments across five challenging benchmarks validate the advantages of ID<sup>3</sup>.
+											</p>
+										    <h4 class="resume-timeline-item-desc-heading font-weight-bold">Keywords:</h4>
+										    <ul class="list-inline">
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Synthetic Face Recognition</span></li>
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Diffusion Models</span></li>
+											</ul>
+									    </div><!--//resume-timeline-item-desc-->
+								    </article><!--//resume-timeline-item-->
+
+								    <article class="resume-timeline-item position-relative pb-5">
+									    <div class="resume-timeline-item-header mb-2">
+										    <div class="d-flex flex-column flex-md-row">
+										        <h3 class="resume-position-title font-weight-bold mb-1">MFAE: Masked Frequency Autoencoders for Domain Generalization Face Anti-Spoofing</h3>
+												<div class="resume-company-name ml-auto">TIFS 2024</div>
+											</div><!--//row-->
+											<div class="resume-position-time">T. Zheng, B. Li, S. Wu, B. Wan, G. Mu, S. Liu, S. Ding, and J. Wang</div>
+										    <div class="resume-position-time">IEEE Transactions on Information Forensics and Security (TIFS), vol. 19, pp. 4058&ndash;4069, 2024.</div>
+											<a href="https://doi.org/10.1109/TIFS.2024.3371266">[ Paper ]</a>
+										</div><!--//resume-timeline-item-header-->
+									    <div class="resume-timeline-item-desc">
+										    <p> 
+												The generalizable face anti-spoofing (FAS) has attracted much attention recently. Even though many existing methods perform well under intra-domain settings, the model's performance in the unseen domain is not satisfying. In this paper, we shift our attention to the frequency domain to seek a solution. Specifically, we examine the characteristics of different frequency band components of FAS images and observe that the model's cross-domain performance is very sensitive to low-frequency features. To alleviate this sensitivity and improve the model's performance in FAS cross-domain tasks, we propose a new approach called Masked Frequency Autoencoders (MFAE). MFAE randomly masks a portion of frequencies on the low-frequency spectrum of the image and then reconstructs the image from the resulting embedding. This innovative Masked Image Modeling (MIM) strategy can be used as a self-supervised task for pre-training vision transformers (ViTs), which can reduce the ViT encoder's sensitivity to domain shifts. Additionally, we add an auxiliary content-regularization decoder in our MFAE to encourage the encoder to be insensitive to low-frequency features. The results show that the model insensitive to low-frequency features performs well on extensive public datasets and outperforms other state-of-the-art methods in cross-domain FAS tasks.
+											</p>
+										    <h4 class="resume-timeline-item-desc-heading font-weight-bold">Keywords:</h4>
+										    <ul class="list-inline">
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Face Anti-Spoofing</span></li>
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Masked Image Modeling</span></li>
+											</ul>
+									    </div><!--//resume-timeline-item-desc-->
+								    </article><!--//resume-timeline-item-->
+
+									<!-- 2021 -->
+								    <article class="resume-timeline-item position-relative pb-5">
+									    <div class="resume-timeline-item-header mb-2">
+										    <div class="d-flex flex-column flex-md-row">
+										        <h3 class="resume-position-title font-weight-bold mb-1">Refining Single Low-Quality Facial Depth Map by Lightweight and Efficient Deep Model</h3>
+												<div class="resume-company-name ml-auto">IJCB 2021</div>
+											</div><!--//row-->
+											<div class="resume-position-time">G. Mu, D. Huang, W. Li, G. Hu, and Y. Wang</div>
+										    <div class="resume-position-time">IEEE International Joint Conference on Biometrics (IJCB), 2021.</div>
+											<a href="https://doi.org/10.1109/IJCB52358.2021.9484381">[ Paper ]</a>
+											<a href="https://github.com/muyouhang/3D-FRM">[ Code ]</a>
+										</div><!--//resume-timeline-item-header-->
+									    <div class="resume-timeline-item-desc">
+										    <p> 
+												Consumer depth sensors have become increasingly common, however, the data are rather coarse and noisy, which is problematic to delicate tasks, such as 3D face modeling and 3D face recognition. In this paper, we present a novel and lightweight 3D Face Refinement Model (3D-FRM), to effectively and efficiently improve the quality of such single facial depth maps. 3D-FRM has an encoder-decoder structure, where the encoder applies depth-wise, point-wise convolutions and the fusion of features of different receptive fields to capture original discriminative information, and the decoder exploits sub-pixel convolutions and the combination of low- and high-level features to achieve strong shape recovery. We also propose a joint loss function to smooth facial surfaces and preserve their identities. In addition, we contribute a large dataset with low- and high-quality 3D face pairs to facilitate this research. Extensive experiments are conducted on the Bosphorus and Lock3DFace datasets, and results show the competency of the proposed method at ameliorating both visual quality and recognition accuracy.
+											</p>
+										    <h4 class="resume-timeline-item-desc-heading font-weight-bold">Keywords:</h4>
+										    <ul class="list-inline">
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">3D Face Reconstruction</span></li>
+											    <li class="list-inline-item"><span class="badge badge-primary badge-pill">Depth Map Refinement</span></li>
+											</ul>
+									    </div><!--//resume-timeline-item-desc-->
+								    </article><!--//resume-timeline-item-->
+
+									<!-- 2019 -->
 								    <article class="resume-timeline-item position-relative pb-5">
 									    
 									    <div class="resume-timeline-item-header mb-2">
 										    <div class="d-flex flex-column flex-md-row">
 										        <h3 class="resume-position-title font-weight-bold mb-1">Led3D: A Lightweight and Efficient Deep Approach to Recognizing Low-quality 3D Faces</h3>
-												<!--<div class="resume-company-name ml-auto">CVPR</div>-->
+												<div class="resume-company-name ml-auto">CVPR 2019</div>
 											</div><!--//row-->
 											
 											<div class="resume-position-time">G. Mu, D. Huang, G. Hu, J. Sun, and Y. Wang</div>
@@ -102,12 +268,14 @@
 									    </div><!--//resume-timeline-item-desc-->
 
 								    </article><!--//resume-timeline-item-->
+
+									<!-- 2018 -->
 									<article class="resume-timeline-item position-relative pb-5">
 									    
 									    <div class="resume-timeline-item-header mb-2">
 										    <div class="d-flex flex-column flex-md-row">
 										        <h3 class="resume-position-title font-weight-bold mb-1">Facial Expression Synthesis by U-Net Conditional Generative Adversarial Networks</h3>
-										        <!--<div class="resume-company-name ml-auto">CVPR</div>-->
+										        <div class="resume-company-name ml-auto">ICMR 2018</div>
 										    </div><!--//row-->
 											<div class="resume-position-time">X. Wang, W. Li, G. Mu, D. Huang, and Y. Wang</div>
 										    <div class="resume-position-time">ACM International Conference on Multimedia Retrieval (ICMR), Yokohama, Japan, 2018.</div>
@@ -168,4 +336,3 @@
 
 </body>
 </html> 
-
