@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>OpenAI 6天破千年难题，AI边界再刷新 · 公众号版</title>
+<style>
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:#eef1f5;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:#374151;}
+.wxtoolbar{position:sticky;top:0;z-index:20;background:#ffffff;border-bottom:1px solid #e5e7eb;padding:10px 16px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;box-shadow:0 1px 3px rgba(0,0,0,.04);}
+.wxbtn{border:0;background:#07c160;color:#fff;font-size:14px;font-weight:700;padding:9px 22px;border-radius:6px;cursor:pointer;}
+.wxbtn:hover{background:#06ad56;}
+.wxhint{font-size:12px;color:#6b7280;line-height:1.5;}
+.wxmsg{font-size:12px;color:#07c160;font-weight:600;}
+.wxpaper{max-width:725px;margin:22px auto 40px;background:#ffffff;padding:28px 24px 36px;border-radius:4px;box-shadow:0 2px 12px rgba(15,23,42,.06);}
+@media (max-width:760px){.wxpaper{margin:12px 8px 24px;padding:20px 14px 28px;}}
+@media print{.wxtoolbar{display:none;}.wxpaper{box-shadow:none;margin:0;padding:0;}}
+</style>
+</head>
+<body>
+<div class="wxtoolbar"><button class="wxbtn" type="button" onclick="copyWechat()">复制到公众号</button><span class="wxhint">复制后打开微信公众号后台 → 正文区 Ctrl+V / 长按粘贴；图片会自动转存</span><span class="wxmsg" id="wxmsg"></span></div>
+<div class="wxpaper">
+<section id="wechat-content" style="max-width:677px;margin:0 auto;padding:0 2px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:16px;line-height:1.75;color:#374151;letter-spacing:0.2px;"><p style="font-size:12px;color:#9ca3af;letter-spacing:2px;margin:0 0 12px;">AI 前沿观察 · 2026-12-29</p>
+<p style="font-size:25px;font-weight:800;line-height:1.45;color:#111827;margin:0 0 10px;">OpenAI 6天破千年难题，AI边界再刷新</p>
+<p style="font-size:15px;font-weight:600;color:#2563eb;line-height:1.65;margin:0 0 22px;">从iPhone开发到Gemini数学限制，AI正在改写规则</p>
+<section style="margin:16px 0 22px;"><img src="https://muyouhang.github.io/ai-news/2026-12-29/cover.png" alt="本地生成的 AI 主题封面" style="width:100%;height:auto;display:block;border:0;border-radius:4px;"><p style="font-size:12px;color:#9ca3af;line-height:1.6;margin:8px 0 0;text-align:center;">图 01　本地 SDXL 生成的封面图（本期封面）</p></section>
+<section style="margin:0 0 26px;"><section style="background:#eff6ff;border-left:3px solid #2563eb;padding:16px 18px;margin:0 0 18px;"><p style="font-size:15px;line-height:1.9;color:#1e3a5f;margin:0;">今天最抓眼球的一条，是「OpenAI连发8篇论文，BSD猜想获完整证明」——OpenAI在6天内完成强BSD猜想证明，突破千禧年难题，引发广泛关注。另一边，Alesha-pro 发布 Tundra 大模型推理引擎也在推进。把 18 条消息摊开看，你会发现它们指向同一件事：AI 正在从实验室加速走进真实场景。花 5 分钟看完这篇，你会知道今天有哪些新进展，更知道它们为什么和你有关。</p></section><section style="border:1px solid #e5e7eb;border-radius:4px;padding:16px 18px;"><p style="font-size:13px;font-weight:700;color:#2563eb;letter-spacing:2px;margin:0 0 12px;">今日速览</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">1</span>【OpenAI】8篇论文6天破千年难题，引发学界震动</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">2</span>【MiniMax】AI管家Bunny统管20项任务，效率提升显著</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">3</span>【OpenSSH】10.7版支持后量子加密，安全边界再拓展</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">4</span>【腾讯云】Token治理指南揭示AI成本黑洞，优化空间巨大</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">5</span>【360】首次揭露打金攻击，金融AI防护方案上线</p></section></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">01</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">大模型推理能力突破边界</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天AI圈炸开了锅，从数学能力到代码生成，再到模型路由优化，全是硬核干货。</p>
+<section style="margin:16px 0 22px;"><img src="https://muyouhang.github.io/ai-news/2026-12-29/img-01.jpg" alt="OpenAI连发8篇论文，BSD猜想获完整证明" style="width:100%;height:auto;display:block;border:0;border-radius:4px;"><p style="font-size:12px;color:#9ca3af;line-height:1.6;margin:8px 0 0;text-align:center;">图 02　图中显示OpenAI数学仓库更新，与OpenAI发布数学论文相关。（大模型推理能力突破边界）</p></section>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">OpenAI用8篇论文证明数学猜想</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">OpenAI在6天内完成强BSD猜想证明，用8篇论文解决千禧年难题。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这项突破不仅展现大模型的推理能力，也预示数学研究可能迎来新范式。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">iPhone也能写iOS应用</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">OpenAI Codex Cloud支持iPhone实时预览iOS开发，无需Xcode配置。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">开发者效率提升明显，低门槛工具可能改变应用开发生态。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：IT之家</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">模型路由成本降66.5%</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">openJiuwen Router在质量不变前提下，成本节省率最高达66.5%。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">技术路线优化带来显著成本优势，或成大模型部署新方向。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">20%任务消耗80%Token预算</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">腾讯云指出Token用量激增未必代表业务增长，需精准分析消耗来源。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">企业需重新思考AI成本结构，Token治理或成关键优化点。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— 大模型推理能力边界被不断拓展，从理论到应用，技术落地速度远超预期。</p></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">02</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">AI管家开始接管复杂任务</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天有几条AI工具新动向，从音乐播放到任务调度，都在悄悄改变人机协作的边界。</p>
+<section style="margin:16px 0 22px;"><img src="https://muyouhang.github.io/ai-news/2026-12-29/img-04.jpg" alt="MiniMax公开AI管家Bunny架构，统管20项任务" style="width:100%;height:auto;display:block;border:0;border-radius:4px;"><p style="font-size:12px;color:#9ca3af;line-height:1.6;margin:8px 0 0;text-align:center;">图 03　图中展示MiniMax Bunny AI管家核心机制与架构图，含事件驱动、异步压缩等技术要点（AI管家开始接管复杂任务）</p></section>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">AI管家能同时管理20项任务</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">MiniMax发布AI管家Bunny，支持长时间对话并管理20项并行任务。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这种统一调度方式能显著提升操作效率，适合需要多任务协作的场景。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">云服务开始自动审计AI行为</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">亚马逊云推出Assurance服务，AI智能体能自动生成审计证据。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这将大幅提升跨账户合规效率，减少人工审核的工作量。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：InfoQ</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">AI可信度靠证据和循环机制</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">新方法通过证据分析和有界智能体循环提升AI系统可信度。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这种机制能让AI决策更透明，对需要高度信任的行业有重要价值。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：InfoQ</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">ChatGPT或将内置Spotify播放器</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">ChatGPT正在开发内置Spotify播放器，支持在对话中播放完整歌曲。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这种整合能简化音乐发现流程，让AI更自然地融入日常娱乐场景。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：IT之家</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— AI工具正在从单一功能向复杂协作演进，未来人机交互将更无缝、更智能。</p></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">03</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">开源项目开始抢手机控制的活</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天有四个新项目值得盯，从大模型引擎到手机控制，都在悄悄改变技术游戏规则。</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">Ampere架构的推理引擎出圈</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">Alesha-pro 发布 Tundra 大模型推理引擎，专为 Ampere 架构优化，GitHub 获 306 星标。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这种专用引擎能显著提升推理性能，对 Ampere 用户来说是个实用选择。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：GitHub</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">手机控制不用 Xcode 了</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">lusor-ai 的 phone-cli 支持 iOS 27+ 和安卓，可通过命令行或 MCP 远程控制手机。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这对零 Xcode 开发者是重大利好，降低手机自动化门槛，技术潜力显著。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：GitHub</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">1.5MB CLI 工具冷启动秒级</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">lusor-ai 的 CLI 工具单文件仅 1.5MB，无依赖，冷启动仅 1 毫秒。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">轻量级设计让工具更易部署，适合资源受限场景，实用性高。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：GitHub</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">OpenSSH 加强未来安全防护</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">OpenSSH 10.7 新增后量子加密支持，密钥类型升级为 NIST P-384。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">应对未来安全威胁，是加密领域的重要升级，对依赖 SSH 的用户影响深远。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：Solidot</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— 手机控制和安全加密正在成为开源社区的新战场，技术下沉趋势明显。</p></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">04</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">AI 强度飙升，汽车销量突破百万</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天有三件大事，零跑卖爆了，AI 预警明年强到难以想象，还有金融安全新动作，值得盯。</p>
+<section style="margin:16px 0 22px;"><img src="https://muyouhang.github.io/ai-news/2026-12-29/img-06.jpg" alt="IT早报 1229：零跑年销破百万，DeepSeek研究员预" style="width:100%;height:auto;display:block;border:0;border-radius:4px;"><p style="font-size:12px;color:#9ca3af;line-height:1.6;margin:8px 0 0;text-align:center;">图 04　零跑汽车销量破百万，图表展示其增长趋势及行业排名（AI 强度飙升，汽车销量突破百万）</p></section>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">零跑年销破百万，AI 强度预警</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">零跑汽车年销量突破百万，单价超10万的产品占比超7成。DeepSeek 研究员刘胜预警，AI 明年强到难以想象。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">汽车销量爆发显示市场对智能车的接受度大幅提升，AI 预警则提示行业可能面临技术拐点。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：IT之家</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">360 揭露新型攻击，AI 安全方案落地</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">360 首次起底‘打金’攻击，推出金融行业 AI 安全防护方案，缩短应急响应时间。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">新型攻击威胁金融安全，AI 防护方案能显著提升响应效率，降低攻击影响。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">药企加码肾病新药研发</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">中国药企布局肾病药物研发，7款在研药物加1款上市药，构建治疗新矩阵。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">肾病治疗领域出现新药矩阵，显示出行业对未满足临床需求的重视。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— AI 技术加速渗透，汽车、金融、医疗多领域同步升级，未来竞争格局将更趋激烈。</p></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">05</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">AI科研突破，从电池到宇宙</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天看到AI在电池和哈勃照片上的应用，这不只是技术，更是跨领域解决实际问题的范例。</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">AI修复哈勃历史照片</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">AI修复哈勃望远镜拍摄的老旧照片，显著提升图像清晰度。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这不仅让科学家看到更清晰的宇宙景象，也验证了AI在图像处理上的强大能力。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— AI正在突破实验室，进入真实世界的复杂场景，未来几年值得关注其在工业与科研中的渗透速度。</p></section>
+<section style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:4px;padding:16px 18px;margin:30px 0 24px;"><p style="font-size:13px;font-weight:700;color:#2563eb;letter-spacing:2px;margin:0 0 12px;">值得关注</p>
+<p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="color:#2563eb;font-weight:700;margin-right:6px;">·</span>OpenAI 6天突破千年难题，AI边界扩展速度远超预期，后续技术路线或转向更复杂的推理场景。</p>
+<p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="color:#2563eb;font-weight:700;margin-right:6px;">·</span>Gemini数学能力受限暴露模型训练短板，谷歌可能重新评估多模态训练策略，影响后续产品迭代节奏。</p>
+<p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="color:#2563eb;font-weight:700;margin-right:6px;">·</span>iPhone开发历史与AI演进形成微妙呼应，硬件与算法协同创新或成下一阶段竞争焦点，开发者需关注跨域合作机会。</p>
+</section>
+<section style="margin:26px 0;"><p style="font-size:15px;line-height:1.95;color:#374151;margin:0;">今天这些消息像拼图碎片，拼出AI演进的新轨迹。当数学能力不再成为瓶颈，当硬件与算法开始共振，我们或许正站在某个拐点上——问题是，这个拐点会指向哪个方向？</p></section>
+<p style="font-size:14px;font-weight:700;color:#111827;margin:32px 0 12px;">参考资料</p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[1] OpenAI连发8篇论文，BSD猜想获完整证明（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/519877.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[2] Alesha-pro 发布 Tundra 大模型推理引擎（GitHub）<br><span style="color:#9ca3af;">https://github.com/alesha-pro/Tundra</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[3] MiniMax公开AI管家Bunny架构，统管20项任务（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/519897.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[4] OpenSSH 10.7 正式发布（Solidot）<br><span style="color:#9ca3af;">https://www.solidot.org/story?sid=86280</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[5] OpenAI Codex Cloud 支持 iPhone 实（IT之家）<br><span style="color:#9ca3af;">https://www.ithome.com/1/048/818.htm</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[6] IT早报 1229：零跑年销破百万，DeepSeek研究员预（IT之家）<br><span style="color:#9ca3af;">https://www.ithome.com/1/048/822.htm</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[7] 中国药企布局肾病新药研发（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/519838.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[8] 谷歌限制Gemini数学能力，设三道红线（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/519945.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[9] openJiuwen JiuwenRouter模型路由双榜第（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/519915.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[10] 360发布金融AI安全防护方案（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/519893.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[11] lusor-ai 血统手机 CLI 与 MCP 服务器（GitHub）<br><span style="color:#9ca3af;">https://github.com/lusor-ai/blood-phone</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[12] AliSharjeell/BUADive：超快 Rust 计（GitHub）<br><span style="color:#9ca3af;">https://github.com/AliSharjeell/BUADive</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[13] AI系统现代化改造的信任构建方法（InfoQ）<br><span style="color:#9ca3af;">https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&amp;utm_medium=article</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[14] lusor-ai/phone-cli：命令行控制真实手机（GitHub）<br><span style="color:#9ca3af;">https://github.com/lusor-ai/phone-cli</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[15] 亚马逊云科技推出 Assurance 服务（InfoQ）<br><span style="color:#9ca3af;">https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&amp;utm_medium=article</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[16] 国产AI科研应用广泛，从电池到哈勃照片（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/519851.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[17] ChatGPT 或整合 Spotify 支持对话内播放歌曲（IT之家）<br><span style="color:#9ca3af;">https://www.ithome.com/1/048/815.htm</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[18] 20%任务消耗80%Token预算！（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/519889.html</span></p>
+<section style="border-top:1px solid #e5e7eb;margin-top:28px;padding-top:14px;"><p style="font-size:11px;color:#9ca3af;line-height:1.7;margin:0 0 6px;">数据来源：arXiv、GitHub 及量子位、InfoQ、Solidot、IT之家等公开信息渠道。</p><p style="font-size:11px;color:#9ca3af;line-height:1.7;margin:0;">本文由 AI 前沿观察整理，基于公开信息源撰写，仅供研究参考。内容由本地模型辅助生成，虽经整理，仍不对信息的完整性与准确性作任何明示或暗示保证，请以原始来源为准。</p></section></section>
+</div>
+<script>
+function wxSetMsg(t){var m=document.getElementById('wxmsg');if(m)m.textContent=t;}
+async function copyWechat(){
+  var el=document.getElementById('wechat-content');
+  if(!el){return;}
+  var html=el.outerHTML;
+  var text=el.innerText||'';
+  try{
+    if(navigator.clipboard && window.ClipboardItem){
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html],{type:'text/html'}),
+        'text/plain': new Blob([text],{type:'text/plain'})
+      })]);
+      wxSetMsg('已复制，去公众号编辑器正文区粘贴');
+      return;
+    }
+  }catch(e){}
+  try{
+    var r=document.createRange(); r.selectNodeContents(el);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    var ok=document.execCommand('copy'); s.removeAllRanges();
+    wxSetMsg(ok?'已复制，去公众号编辑器正文区粘贴':'复制失败，请手动全选正文复制');
+  }catch(e){
+    wxSetMsg('复制失败，请手动全选正文复制');
+  }
+}
+</script>
+</body>
+</html>
