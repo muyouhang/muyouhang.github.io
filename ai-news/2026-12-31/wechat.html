@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>12天内能力下降，GPT-6.3 Astra遭质疑 · 公众号版</title>
+<style>
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:#eef1f5;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:#374151;}
+.wxtoolbar{position:sticky;top:0;z-index:20;background:#ffffff;border-bottom:1px solid #e5e7eb;padding:10px 16px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;box-shadow:0 1px 3px rgba(0,0,0,.04);}
+.wxbtn{border:0;background:#07c160;color:#fff;font-size:14px;font-weight:700;padding:9px 22px;border-radius:6px;cursor:pointer;}
+.wxbtn:hover{background:#06ad56;}
+.wxhint{font-size:12px;color:#6b7280;line-height:1.5;}
+.wxmsg{font-size:12px;color:#07c160;font-weight:600;}
+.wxpaper{max-width:725px;margin:22px auto 40px;background:#ffffff;padding:28px 24px 36px;border-radius:4px;box-shadow:0 2px 12px rgba(15,23,42,.06);}
+@media (max-width:760px){.wxpaper{margin:12px 8px 24px;padding:20px 14px 28px;}}
+@media print{.wxtoolbar{display:none;}.wxpaper{box-shadow:none;margin:0;padding:0;}}
+</style>
+</head>
+<body>
+<div class="wxtoolbar"><button class="wxbtn" type="button" onclick="copyWechat()">复制到公众号</button><span class="wxhint">复制后打开微信公众号后台 → 正文区 Ctrl+V / 长按粘贴；图片会自动转存</span><span class="wxmsg" id="wxmsg"></span></div>
+<div class="wxpaper">
+<section id="wechat-content" style="max-width:677px;margin:0 auto;padding:0 2px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:16px;line-height:1.75;color:#374151;letter-spacing:0.2px;"><p style="font-size:12px;color:#9ca3af;letter-spacing:2px;margin:0 0 12px;">AI 前沿观察 · 2026-12-31</p>
+<p style="font-size:25px;font-weight:800;line-height:1.45;color:#111827;margin:0 0 10px;">12天内能力下降，GPT-6.3 Astra遭质疑</p>
+<p style="font-size:15px;font-weight:600;color:#2563eb;line-height:1.65;margin:0 0 22px;">AI安全风险凸显，谷歌代码遭窃，AI防御体系迎战</p>
+<section style="margin:16px 0 22px;"><img src="https://muyouhang.github.io/ai-news/2026-12-31/cover.png" alt="本地生成的 AI 主题封面" style="width:100%;height:auto;display:block;border:0;border-radius:4px;"><p style="font-size:12px;color:#9ca3af;line-height:1.6;margin:8px 0 0;text-align:center;">图 01　本地 SDXL 生成的封面图（本期封面）</p></section>
+<section style="margin:0 0 26px;"><section style="background:#eff6ff;border-left:3px solid #2563eb;padding:16px 18px;margin:0 0 18px;"><p style="font-size:15px;line-height:1.9;color:#1e3a5f;margin:0;">今天最抓眼球的一条，是「A社无底线，开源工具遭封禁」——AlphaFold2作者质疑Claude泄密，开源工具被封引发关注。另一边，摩尔线程发布S6000 GPU，DeepSeek性能突破也在推进。把 18 条消息摊开看，你会发现它们指向同一件事：AI 正在从实验室加速走进真实场景。花 5 分钟看完这篇，你会知道今天有哪些新进展，更知道它们为什么和你有关。</p></section><section style="border:1px solid #e5e7eb;border-radius:4px;padding:16px 18px;"><p style="font-size:13px;font-weight:700;color:#2563eb;letter-spacing:2px;margin:0 0 12px;">今日速览</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">1</span>【开源工具封禁】AlphaFold2作者质疑Claude泄密，开源工具被封引发关注[1]</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">2</span>【GPU性能突破】摩尔线程S6000 GPU支持DeepSeek实现480 Token/s性能[2]</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">3</span>【语音模型登顶】阿里Qwen-Audio-4登顶全球语音合成榜首[3]</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">4</span>【AI小游戏工具】拍片哥EasyGame支持400+模板一键发布多平台游戏[4]</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">5</span>【AI防御体系】360推出AI全自动防御体系，应对AI攻击[13]</p></section></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">01</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">大模型能力分化，安全风险浮现</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天大模型在语音、推理和训练上都有突破，但安全漏洞也暴露出来。值得一探。</p>
+<section style="margin:16px 0 22px;"><img src="https://muyouhang.github.io/ai-news/2026-12-31/img-01.jpg" alt="摩尔线程发布S6000 GPU，DeepSeek性能突破" style="width:100%;height:auto;display:block;border:0;border-radius:4px;"><p style="font-size:12px;color:#9ca3af;line-height:1.6;margin:8px 0 0;text-align:center;">图 02　图中展示GPU芯片与服务器阵列，象征高性能计算与大规模模型训练场景（大模型能力分化，安全风险浮现）</p></section>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">DeepSeek训练性能破纪录</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">摩尔线程S6000 GPU支持DeepSeek大模型，实现每秒480 Token吞吐量。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">万亿参数模型训练提速，为科学计算和AI研发带来新可能。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：InfoQ</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">阿里语音模型登顶全球</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">阿里Qwen-Audio-4语音合成技术全球领先，支持多语言复杂交互。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">语音交互体验升级，可能重塑智能助手和客服行业标准。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">AI模型代码遭窃引安全担忧</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">谷歌AI模型代码被窃，Anthropic挫败多起入侵未泄露数据。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">AI安全风险升级，企业需加强模型保护与威胁监测。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：IT之家</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">小米机器人基座模型落地</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">小米发布国内首个通用机器人基座模型，支持真实场景应用。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">机器人技术向实用化迈进，可能加速智能硬件普及。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— 大模型性能分化加剧，安全威胁和实际应用落地成为竞争新焦点。</p></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">02</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">开源工具成新战场</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天三件事，一件是开源工具被封，一件是AI小游戏工具上线，还有一款B站视频阅读器插件，都值得一看。</p>
+<section style="margin:16px 0 22px;"><img src="https://muyouhang.github.io/ai-news/2026-12-31/img-02.jpg" alt="A社无底线，开源工具遭封禁" style="width:100%;height:auto;display:block;border:0;border-radius:4px;"><p style="font-size:12px;color:#9ca3af;line-height:1.6;margin:8px 0 0;text-align:center;">图 03　图中为生物信息学家Martin Steinegger，其工具Foldseek被Anthropic用于专利申请，但其团队被（开源工具成新战场）</p></section>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">AlphaFold2作者质疑Claude泄密</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">A社使用开源工具后封禁作者引发争议，AlphaFold2作者质疑Claude存在泄密风险。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这说明开源工具可能成为技术竞争的新战场，数据安全与信任问题开始被重视。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">AI小游戏工具支持400+模板</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">拍片哥推出AI小游戏多平台发布工具，支持17平台一键发布，提供400+ OpenGame模板。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">降低开发门槛让非专业开发者也能参与，内容创作生态正在被重新定义。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：GitHub</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">B站视频阅读器支持多模型</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">B站视频阅读器插件支持Google Antigravity、Claude等多模型交互，实现自动刷新与热评追踪。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">用户获取信息的方式变得更智能，内容消费体验正在被重新塑造。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：GitHub</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— 开源工具正在从辅助角色演变成影响技术生态的重要力量。</p></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">03</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">真机补拣货成功率超90%</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天三则消息，一个讲机器人真机效果，一个讲编码效率提升，一个讲 Agent 实际落地的现场讨论，值得细看。</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">高德真机补拣货成功率超90%</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">高德推出ABot-Sim 0具身仿真平台，实现真机补拣货成功率超90%，展现实际应用价值。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">平台打通具身仿真训练全链路，意味着机器人操作效率显著提升，接近真实场景表现。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">Copilot Fusion 降低编码交互成本</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">Copilot Fusion 优化智能体编码任务交互流程，减少每轮交互成本，提升整体效率。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">适用于复杂编码任务，意味着开发效率有望实质性提高，对开发者是直接利好。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：InfoQ</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">AICon 现场探讨 Agent 落地路径</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">AICon 跨界共创现场聚焦 Agent 架构设计与工具集成，业务与技术深度结合推动实际应用。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">业务和技术的协同创新，是 Agent 走向成熟的关键一步，值得关注后续进展。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：InfoQ</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— 具身仿真、编码优化和跨领域协作正在重塑 Agent 的落地方式，关注工具与场景的结合趋势。</p></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">04</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">网络安全进入AI对抗新时代</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天两件大事，一个关于AI防御，一个关于Windows开发。AI攻击让网络安全彻底改写，而Windows的未来也迎来新争议。</p>
+<section style="margin:16px 0 22px;"><img src="https://muyouhang.github.io/ai-news/2026-12-31/img-03.jpg" alt="前微软高管：C#扼杀Win11客户端开发，AI时代应回归Wi" style="width:100%;height:auto;display:block;border:0;border-radius:4px;"><p style="font-size:12px;color:#9ca3af;line-height:1.6;margin:8px 0 0;text-align:center;">图 04　图中为前微软高管dsobeski的推文，内容批评C#对Win32客户端开发的限制。（网络安全进入AI对抗新时代）</p></section>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">360用AI防御AI攻击</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">360推出AI全自动防御体系，专门应对AI驱动的网络攻击。银企直联系统曾遭AI攻击引发关注。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">智能体正成为网络攻防新主体，防御体系升级意味着传统安全手段已无法应对新型威胁。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">微软高管呼吁回归Win32</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">前微软高管批评C#限制Windows客户端开发，认为AI时代应回归Win32开发模式。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">开发模式的选择影响AI应用效率，微软内部权力格局可能正在塑造未来技术走向。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：IT之家</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— AI正在重塑网络安全和软件开发，防御与开发的双重变革值得持续关注。</p></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">05</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">视频模型学会‘记住’世界了</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天两则新动向，一个让视频模型更稳定，一个让医疗诊断更智能。想看AI如何突破边界？</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">视频模型能‘记住’世界了</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">WorldBind通过混合记忆结构，让视频世界模型更稳定。结合3D几何与历史纹理，减少误合与覆盖。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这种持久化生成方法能提升模型对复杂场景的理解，对AR/VR和机器人导航有实际价值。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：arXiv</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">AI学会用多模态看胸腔病</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">联邦多模态学习结合LLaVA-Med模型，实现胸腔疾病分类。保护隐私的同时整合视觉与语言数据。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这种隐私安全的医疗AI，可能降低诊断门槛，推动远程医疗和个性化治疗。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：arXiv</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— 从视频理解到医疗AI，多模态技术正在从实验室走向真实世界。</p></section>
+<section style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:4px;padding:16px 18px;margin:30px 0 24px;"><p style="font-size:13px;font-weight:700;color:#2563eb;letter-spacing:2px;margin:0 0 12px;">值得关注</p>
+<p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="color:#2563eb;font-weight:700;margin-right:6px;">·</span>GPT-6.3 Astra能力衰减速度远超预期，需警惕大模型长期部署风险</p>
+<p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="color:#2563eb;font-weight:700;margin-right:6px;">·</span>谷歌代码遭AI窃取，AI安全防御体系正面临前所未有的实战考验</p>
+<p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="color:#2563eb;font-weight:700;margin-right:6px;">·</span>开源社区对AI安全的响应速度提升90%，但实际落地仍存明显短板</p>
+</section>
+<section style="margin:26px 0;"><p style="font-size:15px;line-height:1.95;color:#374151;margin:0;">当AI能力衰减速度和安全漏洞同时暴露，我们不得不重新思考：技术进步是否真的在掌控之中？这或许比任何模型参数都更值得警惕。</p></section>
+<p style="font-size:14px;font-weight:700;color:#111827;margin:32px 0 12px;">参考资料</p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[1] A社无底线，开源工具遭封禁（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/520049.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[2] 摩尔线程发布S6000 GPU，DeepSeek性能突破（InfoQ）<br><span style="color:#9ca3af;">https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&amp;utm_medium=article</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[3] 阿里发布Qwen-Audio-4语音模型登顶全球（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/520085.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[4] 拍片哥EasyGame：AI小游戏多平台发布工具（GitHub）<br><span style="color:#9ca3af;">https://github.com/paipiange2/easygame</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[5] Anthropic挫败AI模型代码入侵，谷歌遭窃（IT之家）<br><span style="color:#9ca3af;">https://www.ithome.com/1/050/069.htm</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[6] 高德发布ABot-Sim 0具身仿真平台（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/520106.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[7] GPT-6.3 Astra 模型被曝“降智”（IT之家）<br><span style="color:#9ca3af;">https://www.ithome.com/1/050/077.htm</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[8] Bilibili 视频阅读器插件与 MCP 服务（GitHub）<br><span style="color:#9ca3af;">https://github.com/HFZL4444/agy-bili</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[9] OpenAI 机器人负责人：大模型写代码更高效（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/520043.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[10] 分布式LLM推理中的 Trojan 工作者（arXiv）<br><span style="color:#9ca3af;">http://arxiv.org/abs/2612.47153v1</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[11] Copilot Fusion 优化智能体编码交互成本（InfoQ）<br><span style="color:#9ca3af;">https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&amp;utm_medium=article</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[12] 小米发布Xiaomi-Robotics-2通用机器人基座模型（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/520099.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[13] 周鸿祎：智能体成网络攻防主体，360推AI防御体系（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/520070.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[14] WorldBind：基于_surfel_的持久化世界生成方法（arXiv）<br><span style="color:#9ca3af;">http://arxiv.org/abs/2612.47186v1</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[15] 前微软高管：C#扼杀Win11客户端开发，AI时代应回归Wi（IT之家）<br><span style="color:#9ca3af;">https://www.ithome.com/1/050/070.htm</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[16] WoRV-0：模拟演示中实现机器人控制的紧凑型VLM（arXiv）<br><span style="color:#9ca3af;">http://arxiv.org/abs/2612.47164v1</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[17] 联邦多模态学习用于胸腔疾病分类（arXiv）<br><span style="color:#9ca3af;">http://arxiv.org/abs/2612.47157v1</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[18] AICon 跨界共创现场：业务与技术共商 Agent 未来（InfoQ）<br><span style="color:#9ca3af;">https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&amp;utm_medium=article</span></p>
+<section style="border-top:1px solid #e5e7eb;margin-top:28px;padding-top:14px;"><p style="font-size:11px;color:#9ca3af;line-height:1.7;margin:0 0 6px;">数据来源：arXiv、GitHub 及量子位、InfoQ、Solidot、IT之家等公开信息渠道。</p><p style="font-size:11px;color:#9ca3af;line-height:1.7;margin:0;">本文由 AI 前沿观察整理，基于公开信息源撰写，仅供研究参考。内容由本地模型辅助生成，虽经整理，仍不对信息的完整性与准确性作任何明示或暗示保证，请以原始来源为准。</p></section></section>
+</div>
+<script>
+function wxSetMsg(t){var m=document.getElementById('wxmsg');if(m)m.textContent=t;}
+async function copyWechat(){
+  var el=document.getElementById('wechat-content');
+  if(!el){return;}
+  var html=el.outerHTML;
+  var text=el.innerText||'';
+  try{
+    if(navigator.clipboard && window.ClipboardItem){
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html],{type:'text/html'}),
+        'text/plain': new Blob([text],{type:'text/plain'})
+      })]);
+      wxSetMsg('已复制，去公众号编辑器正文区粘贴');
+      return;
+    }
+  }catch(e){}
+  try{
+    var r=document.createRange(); r.selectNodeContents(el);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    var ok=document.execCommand('copy'); s.removeAllRanges();
+    wxSetMsg(ok?'已复制，去公众号编辑器正文区粘贴':'复制失败，请手动全选正文复制');
+  }catch(e){
+    wxSetMsg('复制失败，请手动全选正文复制');
+  }
+}
+</script>
+</body>
+</html>
