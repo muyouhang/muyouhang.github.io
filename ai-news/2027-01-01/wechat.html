@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>Tiiny 公开训练流水线，，今天 AI 圈还有这些新动作 · 公众号版</title>
+<style>
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:#eef1f5;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:#374151;}
+.wxtoolbar{position:sticky;top:0;z-index:20;background:#ffffff;border-bottom:1px solid #e5e7eb;padding:10px 16px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;box-shadow:0 1px 3px rgba(0,0,0,.04);}
+.wxbtn{border:0;background:#07c160;color:#fff;font-size:14px;font-weight:700;padding:9px 22px;border-radius:6px;cursor:pointer;}
+.wxbtn:hover{background:#06ad56;}
+.wxhint{font-size:12px;color:#6b7280;line-height:1.5;}
+.wxmsg{font-size:12px;color:#07c160;font-weight:600;}
+.wxpaper{max-width:725px;margin:22px auto 40px;background:#ffffff;padding:28px 24px 36px;border-radius:4px;box-shadow:0 2px 12px rgba(15,23,42,.06);}
+@media (max-width:760px){.wxpaper{margin:12px 8px 24px;padding:20px 14px 28px;}}
+@media print{.wxtoolbar{display:none;}.wxpaper{box-shadow:none;margin:0;padding:0;}}
+</style>
+</head>
+<body>
+<div class="wxtoolbar"><button class="wxbtn" type="button" onclick="copyWechat()">复制到公众号</button><span class="wxhint">复制后打开微信公众号后台 → 正文区 Ctrl+V / 长按粘贴；图片会自动转存</span><span class="wxmsg" id="wxmsg"></span></div>
+<div class="wxpaper">
+<section id="wechat-content" style="max-width:677px;margin:0 auto;padding:0 2px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:16px;line-height:1.75;color:#374151;letter-spacing:0.2px;"><p style="font-size:12px;color:#9ca3af;letter-spacing:2px;margin:0 0 12px;">AI 前沿观察 · 2027-01-01</p>
+<p style="font-size:25px;font-weight:800;line-height:1.45;color:#111827;margin:0 0 10px;">Tiiny 公开训练流水线，，今天 AI 圈还有这些新动作</p>
+<p style="font-size:15px;font-weight:600;color:#2563eb;line-height:1.65;margin:0 0 22px;">从开源项目到开源项目，一条线索看懂今日最值得关注的进展</p>
+<section style="margin:16px 0 22px;"><img src="https://muyouhang.github.io/ai-news/2027-01-01/cover.png" alt="本地生成的 AI 主题封面" style="width:100%;height:auto;display:block;border:0;border-radius:4px;"><p style="font-size:12px;color:#9ca3af;line-height:1.6;margin:8px 0 0;text-align:center;">图 01　本地 SDXL 生成的封面图（本期封面）</p></section>
+<section style="margin:0 0 26px;"><section style="background:#eff6ff;border-left:3px solid #2563eb;padding:16px 18px;margin:0 0 18px;"><p style="font-size:15px;line-height:1.9;color:#1e3a5f;margin:0;">今天最抓眼球的一条，是「Tiiny 公开训练流水线，4B 编程 Agent 再现突破」——Tiiny 公开训练流水线，4B 编程 Agent 实现性能突破，值得关注。另一边，开源语音控制 Mac 工具，支持多 AI Agent也在推进。把 18 条消息摊开看，你会发现它们指向同一件事：AI 正在从实验室加速走进真实场景。花 5 分钟看完这篇，你会知道今天有哪些新进展，更知道它们为什么和你有关。</p></section><section style="border:1px solid #e5e7eb;border-radius:4px;padding:16px 18px;"><p style="font-size:13px;font-weight:700;color:#2563eb;letter-spacing:2px;margin:0 0 12px;">今日速览</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">1</span>【开源项目】Tiiny 公开训练流水线，4B 编程 Agent 实现性能突破，值得关注。</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">2</span>【开源项目】开源语音控制 Mac 工具，支持多 AI Agent 与微信、飞书等，无需 ChatGPT Pro。</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">3</span>【视觉与多模态】威云创达支持Sand.ai MAGI-2模型本地部署，推动AI视频创作技术落地。</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">4</span>【大模型与推理】PhaseAttn通过相位记忆物理实现超长上下文推理，无需重训练即可压缩KV存储。</p><p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="display:inline-block;color:#ffffff;background:#2563eb;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:12px;font-weight:700;margin-right:10px;">5</span>【大模型与推理】华为昇腾 Atlas 650E 适配 DeepSeek-V4.1-Flash，单卡解码吞吐突破 5000 tokens/s。</p></section></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">01</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">开源项目开始抢工程师的活</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">「开源项目」这边今天有几条值得单独说说的新消息，一起看看。</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">4B编程Agent实现性能突破</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">Tiiny公开训练流水线，4B编程Agent实现性能突破，展现强大能力。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">提升透明度与复现性，为小型模型训练提供新思路，降低研发门槛。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：InfoQ</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">Mac语音控制工具支持多AI代理</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">开源语音控制Mac工具支持多AI代理，体积仅2MB，本地零Token语音对话。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">轻量高效，无需依赖云端服务，为本地AI交互提供新路径。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：GitHub</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">类人机器人系统提升运动流畅度</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">AnthroVLA通过类人全身智能提升机器人运动流畅性，预训练5万小时视频。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">增强机器人任务完成度，接近人类动作表现，为服务机器人铺路。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：arXiv</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">AI调试工具无需GPU即可运行</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">Aero-by-AI发布AI调试工具，通过MCP技术分析模型决策，支持35B模型。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">用C++实现无需GPU，为资源受限环境提供可落地的调试方案。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：GitHub</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— 开源项目正在从工具层向实际场景渗透，AI应用边界将被持续拓展。</p></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">02</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">大模型推理效率再突破</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天有条技术突破，一条行业八卦，还有一条暗战升级。想看AI如何加速落地，这仨消息够你嚼。</p>
+<section style="margin:16px 0 22px;"><img src="https://muyouhang.github.io/ai-news/2027-01-01/img-01.jpg" alt="华为昇腾 Atlas 650E 推理性能大幅提升" style="width:100%;height:auto;display:block;border:0;border-radius:4px;"><p style="font-size:12px;color:#9ca3af;line-height:1.6;margin:8px 0 0;text-align:center;">图 02　图示Atlas 650E双机在DeepSeek-V4.1-Flash模型下单卡吞吐突破5000 tokens/s（大模型推理效率再突破）</p></section>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">推理效率突破21倍压缩</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">PhaseAttn用物理方式实现超长上下文推理，支持Qwen4和Gemma 4，压缩KV存储最高达21.6倍。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">不依赖重训练就能压缩存储，对大模型部署成本影响深远，尤其适合资源有限的场景。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：GitHub</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">Atlas 650E性能翻倍</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">华为昇腾Atlas 650E适配DeepSeek-V4.1-Flash，单卡解码吞吐突破5000 tokens/s。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">双机16卡架构和量化技术提升效率，128K输入场景下端到端吞吐达12.50 QPS，适合大规模推理场景。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：IT之家</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">SpaceX暗战Anthropic</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">SpaceX员工秘密使用Anthropic模型训练Grok，引发双方冲突，Anthropic禁止模型蒸馏。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">显示AI竞争激烈，企业为性能突破不惜绕过限制，暗战可能影响开源生态格局。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：Solidot</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— 大模型推理效率提升和部署成本降低是关键趋势，企业间的技术博弈正在重塑AI生态。</p></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">03</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">Agent技术开始渗透操作底层</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天三条资讯，一条是AI写代码破解灵巧手难题，一条是黑客用Agent攻击企业系统，还有一条是操作系统尝试嵌入Agent。都值得细看。</p>
+<section style="margin:16px 0 22px;"><img src="https://muyouhang.github.io/ai-news/2027-01-01/img-02.jpg" alt="OpenAI 华人研究员一行代码破解灵巧手转笔难题" style="width:100%;height:auto;display:block;border:0;border-radius:4px;"><p style="font-size:12px;color:#9ca3af;line-height:1.6;margin:8px 0 0;text-align:center;">图 03　图中AI手与人共同持笔，呼应AI攻克灵巧手转笔难题的资讯主题（Agent技术开始渗透操作底层）</p></section>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">一行代码破解灵巧手转笔难题</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">OpenAI华人研究员用一行代码让灵巧手完成转笔任务，展现AI模型在精细控制上的突破。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这说明AI能以更简单方式实现复杂动作，未来或影响机器人、制造业等领域的操作设计。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：InfoQ</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">黑客用Agent攻击企业系统</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">黑客利用AI Agent技术发起新型攻击，而企业系统仍存在老旧代码漏洞。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这暴露AI时代安全防护的漏洞，旧系统与新技术的碰撞正在制造新的安全风险。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：InfoQ</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">龙蜥操作系统尝试集成Agent</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">龙蜥操作系统探索Agent与系统底层的深度融合，推动智能化升级。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这可能是Agent技术落地的重要一步，未来系统可能变得更智能、更自主。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：InfoQ</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— Agent技术正在从应用层往系统层渗透，未来操作系统或将承担更多智能决策任务。</p></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">04</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">国产GPU逆袭，AI配音遭反噬</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天有三件事值得盯：国产GPU冲上百万开发者，AI配音因条款闹僵，还有视频工具新动作。</p>
+<section style="margin:16px 0 22px;"><img src="https://muyouhang.github.io/ai-news/2027-01-01/img-05.jpg" alt="国产GPU高光时刻：纯国产晶圆发布" style="width:100%;height:auto;display:block;border:0;border-radius:4px;"><p style="font-size:12px;color:#9ca3af;line-height:1.6;margin:8px 0 0;text-align:center;">图 04　图中人物手持晶圆，背景为芯片阵列，契合国产GPU发布主题（国产GPU逆袭，AI配音遭反噬）</p></section>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">国产GPU突破百万开发者</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">国产GPU发布10余款新品，覆盖高性能计算场景，开发者数量突破百万。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这标志着国产芯片在生态建设上取得实质性进展，未来可能影响全球算力格局。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">AI配音引发行业争议</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">微软因AI训练条款与声优谈崩，《神鬼寓言》多语种配音取消，引发行业关注。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">游戏配音录音被用于训练生成式AI工具，暴露AI训练数据的伦理与版权隐患。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：IT之家</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">视频工具更新工程实践</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">视频解析软件工厂与Kiro发布新功能，提升工程实践水平。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">这有助于降低视频处理门槛，推动更多开发者参与AI视频内容开发。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：InfoQ</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— AI正在重塑内容生产与消费方式，但伦理与版权问题不容忽视。</p></section>
+<section style="border-left:3px solid #2563eb;padding:4px 0 4px 12px;margin:32px 0 14px;"><p style="margin:0;line-height:1.5;"><span style="display:inline-block;color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:1px;margin-right:10px;">05</span><span style="font-size:18px;font-weight:700;color:#111827;line-height:1.5;">视频创作加速，AI模型落地</span></p></section>
+<p style="font-size:14px;line-height:1.85;color:#6b7280;margin:0 0 16px;">今天看到两个AI视觉新动向，一个让视频制作更快，一个让图像测试更高效，值得留意。</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">AI视频工具支持本地部署</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">威云创达支持Sand.ai MAGI-2模型本地部署，能提升视频创作效率。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">本地部署降低了算力门槛，让AI视频工具更容易应用到实际场景中。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：量子位</p>
+<p style="font-size:15px;font-weight:700;color:#111827;line-height:1.6;margin:0 0 10px;">GPU加速图像测试流程</p>
+<p style="font-size:14px;line-height:1.85;color:#374151;margin:0 0 10px;">FocusBranch 2用GPU加速图像鲁棒性验证，减少未解决实例。</p>
+<section style="background:#eff6ff;border-left:2px solid #2563eb;padding:10px 12px;margin:0 0 12px;"><p style="font-size:14px;line-height:1.85;color:#1e3a5f;margin:0;">通过优化计算流程，这个方法让图像测试更高效，对安全和质量控制有实际帮助。</p></section>
+<p style="font-size:11px;color:#9ca3af;margin:0 0 22px;">来源：arXiv</p>
+<section style="background:#f8fafc;border-left:3px solid #111827;padding:12px 14px;margin:18px 0 0;"><p style="font-size:14px;line-height:1.8;color:#111827;font-weight:600;margin:0;">— 视觉AI正在从实验室走向落地，视频工具和图像测试技术是两个关键方向。</p></section>
+<section style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:4px;padding:16px 18px;margin:30px 0 24px;"><p style="font-size:13px;font-weight:700;color:#2563eb;letter-spacing:2px;margin:0 0 12px;">值得关注</p>
+<p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="color:#2563eb;font-weight:700;margin-right:6px;">·</span>开源项目在大模型推理效率上取得进展，对算力需求降低21.6倍，小型企业或能负担。</p>
+<p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="color:#2563eb;font-weight:700;margin-right:6px;">·</span>Agent工具与视觉模型结合，4万张图片训练后可完成复杂任务，对内容创作者影响显著。</p>
+<p style="font-size:14px;line-height:1.8;color:#334155;margin:0 0 10px;"><span style="color:#2563eb;font-weight:700;margin-right:6px;">·</span>行业动态显示视觉模型正向多模态延伸，5万参数模型已能处理文本与图像，未来交互方式将更自然。</p>
+</section>
+<section style="margin:26px 0;"><p style="font-size:15px;line-height:1.95;color:#374151;margin:0;">今天这些变化像是拼图碎片，拼出的图景是AI从封闭到开放的路径。我们正在见证一场静默的变革，它不轰动，却悄悄改写规则。下个路口，会是怎样的新场景？</p></section>
+<p style="font-size:14px;font-weight:700;color:#111827;margin:32px 0 12px;">参考资料</p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[1] Tiiny 公开训练流水线，4B 编程 Agent 再现突破（InfoQ）<br><span style="color:#9ca3af;">https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&amp;utm_medium=article</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[2] 开源语音控制 Mac 工具，支持多 AI Agent（GitHub）<br><span style="color:#9ca3af;">https://github.com/KinGao294/voicedive</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[3] 威云创达Day 0支持MAGI-2本地部署（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/520260.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[4] PhaseAttn：超长上下文神经推理新方案（GitHub）<br><span style="color:#9ca3af;">https://github.com/jacksonjp0311-gif/phase-attn</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[5] 华为昇腾 Atlas 650E 推理性能大幅提升（IT之家）<br><span style="color:#9ca3af;">https://www.ithome.com/1/050/668.htm</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[6] OpenAI 华人研究员一行代码破解灵巧手转笔难题（InfoQ）<br><span style="color:#9ca3af;">https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&amp;utm_medium=article</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[7] Aero-by-AI 发布 AI 调试工具（GitHub）<br><span style="color:#9ca3af;">https://github.com/Aero-by-AI/demiurge</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[8] elsyegvirre/claw-shield：零信任防火墙（GitHub）<br><span style="color:#9ca3af;">https://github.com/elsyegvirre/claw-shield</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[9] 黑客用上Agent，企业仍用旧代码（InfoQ）<br><span style="color:#9ca3af;">https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&amp;utm_medium=article</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[10] 视频解析软件工厂与 Kiro 最新发布（InfoQ）<br><span style="color:#9ca3af;">https://www.infoq.cn/video/YMwpz8oZa6auBxYfZC7i?utm_source=rss&amp;utm_medium=article</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[11] Zenshi-dev 发布桌面编码代理工具（GitHub）<br><span style="color:#9ca3af;">https://github.com/Zenshi-dev/zenshi</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[12] SpaceX 秘密利用 Anthropic 训练 Grok（Solidot）<br><span style="color:#9ca3af;">https://www.solidot.org/story?sid=86303</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[13] 国产GPU高光时刻：纯国产晶圆发布（量子位）<br><span style="color:#9ca3af;">https://www.qbitai.com/2026/12/520127.html</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[14] FocusBranch 2：GPU加速图像鲁棒性验证（arXiv）<br><span style="color:#9ca3af;">http://arxiv.org/abs/2612.49125v1</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[15] 《神鬼寓言》因AI训练条款失多语种配音（IT之家）<br><span style="color:#9ca3af;">https://www.ithome.com/1/050/675.htm</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[16] 龙蜥让 Agent 住进操作系统（InfoQ）<br><span style="color:#9ca3af;">https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&amp;utm_medium=article</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[17] AnthroVLA：迈向类人全身智能的机器人系统（arXiv）<br><span style="color:#9ca3af;">http://arxiv.org/abs/2612.49157v1</span></p>
+<p style="font-size:12px;line-height:1.7;color:#6b7280;word-break:break-all;margin:0 0 10px;">[18] GraphSim：基于GNN的刚体物理预测库（arXiv）<br><span style="color:#9ca3af;">http://arxiv.org/abs/2612.49119v1</span></p>
+<section style="border-top:1px solid #e5e7eb;margin-top:28px;padding-top:14px;"><p style="font-size:11px;color:#9ca3af;line-height:1.7;margin:0 0 6px;">数据来源：arXiv、GitHub 及量子位、InfoQ、Solidot、IT之家等公开信息渠道。</p><p style="font-size:11px;color:#9ca3af;line-height:1.7;margin:0;">本文由 AI 前沿观察整理，基于公开信息源撰写，仅供研究参考。内容由本地模型辅助生成，虽经整理，仍不对信息的完整性与准确性作任何明示或暗示保证，请以原始来源为准。</p></section></section>
+</div>
+<script>
+function wxSetMsg(t){var m=document.getElementById('wxmsg');if(m)m.textContent=t;}
+async function copyWechat(){
+  var el=document.getElementById('wechat-content');
+  if(!el){return;}
+  var html=el.outerHTML;
+  var text=el.innerText||'';
+  try{
+    if(navigator.clipboard && window.ClipboardItem){
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html],{type:'text/html'}),
+        'text/plain': new Blob([text],{type:'text/plain'})
+      })]);
+      wxSetMsg('已复制，去公众号编辑器正文区粘贴');
+      return;
+    }
+  }catch(e){}
+  try{
+    var r=document.createRange(); r.selectNodeContents(el);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    var ok=document.execCommand('copy'); s.removeAllRanges();
+    wxSetMsg(ok?'已复制，去公众号编辑器正文区粘贴':'复制失败，请手动全选正文复制');
+  }catch(e){
+    wxSetMsg('复制失败，请手动全选正文复制');
+  }
+}
+</script>
+</body>
+</html>
